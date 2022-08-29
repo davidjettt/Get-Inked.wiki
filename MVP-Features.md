@@ -1,0 +1,1 @@
+Get Inked is a web app where tattoo artists can post images of their portfolio to obtain more clients. Users can view an artists' portfolio and schedule an appointment if they see an artist that they like. 
