@@ -1,1 +1,16 @@
 Get Inked is a web app where tattoo artists can post images of their portfolio to obtain more clients. Users can view an artists' portfolio and schedule an appointment if they see an artist that they like. 
+
+## 1. Sign up, log in, log out, guest/demo user log in
+* Users can sign up, log in, and log out.
+* Users can use a demo login to try the site.
+* Users can't use certain features without logging in (like posting a review or bookmarking an artist/image).
+* Logged in users are directed to the home page with a profile icon on the navigation bar indicating they are logged in.
+* Logged out users are directed back to the home page.
+
+## 2. Posting tattoo images
+* Logged in users can post tattoo images of previous work they have done onto their portfolio for others to see.
+* Logged in users will also be able to edit or delete images that they have previously posted.
+
+## 3. Artist Reviews
+* Users will be able to view all the reviews associated with a particular artist.
+* Logged in users will be able to create a review for an artist, as well as edit or delete them. 
