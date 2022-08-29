@@ -35,8 +35,9 @@ Get Inked is a web app where authenticated users can create or join a tattoo stu
 
 # Bonus Features
 
-## 5. Direct Messaging
-* After submitting an appointment form, logged in users will be able to receive and send messages from the artist they want to get tattooed by. This is where coordinating the date and time of the appointment will take place.  
+## 5. Bookmarks
+* Logged in users will be able to bookmark studios and/or tattoo images that they like.
+* Logged in users will be able to 'unbookmark' studios and/or tattoo images that they do not want saved anymore.
 
 ## 6. Search + Filters
 * Users will be able to search or filter for a specific artist or tattoo style they are looking for.
