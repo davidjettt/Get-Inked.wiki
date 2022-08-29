@@ -10,6 +10,9 @@ Get Inked is a web app where tattoo artists can post images of their portfolio t
 * Logged out users are directed back to the home page.
 
 
+# MVP Features
+
+
 ## 1. Studios
 * Users will be able to view all studios on a single page.
 * Logged in users can create a studio by completing a form with the appropriate information.
