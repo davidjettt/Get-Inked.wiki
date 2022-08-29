@@ -31,7 +31,7 @@ Get Inked is a web app where tattoo artists can post images of their portfolio t
 
 # Bonus Features
 
-## Bookmarks
+## 5. Bookmarks
 * Logged in users will be able to bookmark(save) studios and tattoo images to view later.
 * Logged in users can also 'undo' a bookmark.
 
