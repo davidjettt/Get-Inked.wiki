@@ -14,3 +14,16 @@ Get Inked is a web app where tattoo artists can post images of their portfolio t
 ## 3. Artist Reviews
 * Users will be able to view all the reviews associated with a particular artist.
 * Logged in users will be able to create a review for an artist, as well as edit or delete them. 
+
+## 4. Appointments
+* Logged in users will be able to view what appointments that they have or what appointments that they have scheduled.
+* Logged in users will be able to schedule an appointment with an artist by completing a form with additional information on what tattoo they would like. 
+* Logged in users will be able to edit or delete appointments as well.
+
+# Bonus Features
+
+## 5. Direct Messaging
+* Logged in users will be able to send and receive direct messages form other users.
+
+## 6. Search + Filters
+* Users will be able to search or filter for a specific artist or tattoo style they are looking for.
