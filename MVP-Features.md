@@ -19,8 +19,9 @@ Get Inked is a web app where tattoo artists can post images of their portfolio t
 * Logged in users will be able to edit existing studio information or delete their studios too.
 * Other logged in users will also be able to join a studio (a logged in user can only be a part of 1 studio at a time)
 
-## 2. Tattoo Images
+## 2. Tattoo Images 
 * Logged in users can post tattoo images of previous work they have done onto the studio they are a part of.
+* Logged in users will be able to view the images on the studio page or the image owner's profile page. 
 * Logged in users will also be able to edit or delete images that they have previously posted.
 
 ## 3. Studio Reviews
