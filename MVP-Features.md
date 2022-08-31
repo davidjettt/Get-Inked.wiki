@@ -17,12 +17,11 @@ Get Inked is a web app where authenticated users can create or join a tattoo stu
 * Users will be able to view all studios on a single page.
 * Logged in users can create a studio by completing a form with the appropriate information.
 * Logged in users will be able to edit existing studio information or delete their studios too.
-* Other logged in users will also be able to join a studio (a logged in user can only be a part of 1 studio at a time)
 
 ## 2. Tattoo Images 
 * Logged in users can post tattoo images of previous work they have done onto the studio they are a part of.
 * Logged in users will be able to view the images on the studio page or the image owner's profile page. 
-* Logged in users will also be able to edit or delete images that they have previously posted.
+* Logged in users will also be able to edit their image description or delete images that they have previously posted.
 
 ## 3. Studio Reviews
 * Users will be able to view all the reviews associated with a studio.
@@ -39,5 +38,8 @@ Get Inked is a web app where authenticated users can create or join a tattoo stu
 * Logged in users will be able to bookmark studios and/or tattoo images that they like.
 * Logged in users will be able to 'unbookmark' studios and/or tattoo images that they do not want saved anymore.
 
-## 6. Search + Filters
+## 6. Joining Studios
+* Other logged in users will also be able to join or leave a studio (a logged in user can only be a part of 1 studio at a time)
+
+## 7. Search + Filters
 * Users will be able to search or filter for a specific artist or tattoo style they are looking for.
