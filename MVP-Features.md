@@ -38,7 +38,7 @@ Get Inked is a web app where authenticated users can create or join a tattoo stu
 * Logged in users will be able to bookmark studios and/or tattoo images that they like.
 * Logged in users will be able to 'unbookmark' studios and/or tattoo images that they do not want saved anymore.
 
-## 6. Joining Studios
+## 6. Joining Studios 
 * Other logged in users will also be able to join or leave a studio (a logged in user can only be a part of 1 studio at a time)
 
 ## 7. Search + Filters
