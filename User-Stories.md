@@ -40,7 +40,7 @@
 
 ### View Studios
 
-* As user, I want to be able to view all the studios.
+* As logged in user, I want to be able to view all the studios.
   * When I'm on the `/studios` page:
     * I can see all the studios
   * When I'm on the `/studios/:studioId` page:
@@ -66,30 +66,28 @@
 
 ### View Image
 
-* As a user, I want to be able to view a studio's portfolio (tattoo) images.
+* As a logged in user, I want to be able to view a studio's portfolio (tattoo) images.
   * When I'm on the `/studios/:studioId` page:
     * I can view all the tattoo images for that studio.
-  * When I'm on the `/studios/:studioId/images/:imageId` page:
-    * I can view the image with bigger dimensions.
-  * When I'm on the `/users/:userId` page:
-    * I can view all of the images I have uploaded
+  * When I click on an image on the `/studios/:studioId` or `/tattoos` page:
+    * A modal opens and I can view the image with bigger dimensions.
 
 ### Create an Image
 
 * As a logged in user, I want to be able to post an image to the studio that I am a part of.
   * When I'm on the `/studios/:studioId` page:
     * I can fill out a form to upload an image to the studio's portfolio. 
-    * This image will appear in both the studio's portfolio and my own portfolio.
+    * This image will appear in both the studio's portfolio as well as the `/tattoos` page.
 
 ### Updating an Image
-* As a logged in user, I want to be able to update information about an image that I own.
-  * When I'm on the `/studios/:studioId/image/:imageId` or `/users/:userId/images/:imageId` page:
-    * I can complete a form to update the information of my image.
+* As a logged in user, I want to be able to update the description about an image that I own.
+  * When I'm on the `/studios/:studioId` or `/tattoos` page:
+    * I can complete a form to update the description of my image from a modal that opens up.
 
 ### Delete an Image
 * As a logged in user, I want to be able to delete a tattoo image I don't want anymore.
-  * When I'm on the `/studios/:studioId/image/:imageId` or `/users/:userId/images/:imageId` page:
-    * I can click a "Delete" button to delete the image.
+  * When I'm on the `/studios/:studioId` or `/tattoos` page:
+    * I can click a "Delete" button to delete the image from a modal that opens up.
 
 # Studio Reviews
 
